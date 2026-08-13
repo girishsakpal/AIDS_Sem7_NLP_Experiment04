@@ -1,0 +1,18 @@
+Performed by Girish Sakpal(UIN: 231A011)
+[('i', 'i', 'Base/root form'),
+ ('like', 'like', 'Base/root form'),
+ ('computation',
+  'computation',
+  "Derivational: 'computation' + -ation -> used for nominalization"),
+ ('this', 'this', 'Base/root form'),
+ ('experiment', 'experiment', 'Base/root form'),
+ ('is', 'be', "Inflectional or irregular form of 'be"),
+ ('performed',
+  'perform',
+  "Inflectional: Past participle/simple past form of 'perform'"),
+ ('by', 'by', 'Base/root form'),
+ ('girish', 'girish', 'Base/root form'),
+ ('i', 'i', 'Base/root form'),
+ ('like', 'like', 'Base/root form'),
+ ('data', 'data', 'Base/root form'),
+ ('science', 'science', 'Base/root form')]
